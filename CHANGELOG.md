@@ -7,6 +7,10 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
+### ⚙️ Internal Changes
+
+- Clean up dev dependencies & fix CI.
+
 ## [4.0.0-beta.2] - 2026-10-20
 
 ### ⚙️ Internal Changes
