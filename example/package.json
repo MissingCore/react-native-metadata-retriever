@@ -12,18 +12,18 @@
   "dependencies": {
     "@missingcore/react-native-metadata-retriever": "workspace:*",
     "@shopify/flash-list": "2.3.3",
-    "@tanstack/react-query": "5.104.5",
-    "expo": "58.0.16",
-    "expo-file-system": "58.0.10",
-    "expo-image": "58.0.16",
-    "expo-media-library": "58.0.11",
-    "expo-status-bar": "58.0.3",
+    "@tanstack/react-query": "5.108.6",
+    "expo": "58.1.1",
+    "expo-file-system": "58.0.16",
+    "expo-image": "58.0.19",
+    "expo-media-library": "58.0.14",
+    "expo-status-bar": "58.0.5",
     "react": "catalog:",
     "react-native": "catalog:",
-    "react-native-safe-area-context": "5.10.1"
+    "react-native-safe-area-context": "5.11.1"
   },
   "devDependencies": {
-    "expo-build-properties": "58.0.11",
+    "expo-build-properties": "58.0.12",
     "react-native-builder-bob": "catalog:"
   }
 }
