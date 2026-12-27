@@ -7,9 +7,9 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
-### ⚡ Changes
+### ⚙️ Internal Changes
 
-- Upgrade `kotlinVersion` to `2.2.10` from `2.1.20`.
+- Update project files based on fresh `npx create-react-native-library`.
 
 ## [4.1.0] - 2026-12-26
 
