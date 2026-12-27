@@ -7,6 +7,11 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
+### ⚡ Changes
+
+- Upgrade `kotlinVersion` to `2.1.20` from `2.0.21`.
+- Upgrade `targetSdkVersion` to `37` from `36`.
+
 ### ⚙️ Internal Changes
 
 - Bumped dependencies.

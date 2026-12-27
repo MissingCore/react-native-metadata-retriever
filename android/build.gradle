@@ -1,9 +1,9 @@
 buildscript {
   ext.MetadataRetriever = [
-    kotlinVersion: "2.0.21",
+    kotlinVersion: "2.1.20",
     minSdkVersion: 24,
     compileSdkVersion: 36,
-    targetSdkVersion: 36
+    targetSdkVersion: 37
   ]
 
   ext.getExtOrDefault = { prop ->
