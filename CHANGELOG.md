@@ -11,6 +11,7 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 - Upgrade `kotlinVersion` to `2.1.20` from `2.0.21`.
 - Upgrade `targetSdkVersion` to `37` from `36`.
+- Bumped AndroidX media3 to `1.11.2` from `1.10.1`.
 
 ### ⚙️ Internal Changes
 
