@@ -7,6 +7,10 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
+### ⚙️ Internal Changes
+
+- Update project files based on fresh `npx create-react-native-library`.
+
 ## [4.1.0] - 2026-12-26
 
 ### ⚡ Changes
