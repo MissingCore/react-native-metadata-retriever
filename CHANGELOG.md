@@ -7,6 +7,8 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
+## [4.1.0] - 2026-12-26
+
 ### ⚡ Changes
 
 - Upgrade `kotlinVersion` to `2.1.20` from `2.0.21`.
@@ -459,7 +461,8 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 Add section to make `release-it` not complain that this is missing. 2024-07-20 is when we really started working on this repository.
 
-[Unreleased]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v4.0.0...HEAD
+[Unreleased]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v4.1.0...HEAD
+[4.1.0]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v4.0.0-beta.2...v4.0.0
 [4.0.0-beta.2]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v4.0.0-beta.1...v4.0.0-beta.2
 [4.0.0-beta.1]: https://github.com/MissingCore/react-native-metadata-retriever/compare/v3.2.1...v4.0.0-beta.1
