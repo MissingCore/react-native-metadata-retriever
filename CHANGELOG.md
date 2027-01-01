@@ -7,6 +7,10 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 
 ## [Unreleased]
 
+### ❗ Breaking Changes
+
+- No longer have `albumArtist` fallback to `artist` if it's undefined & `album` is defined.
+
 ### ⚙️ Internal Changes
 
 - Update project files based on fresh `npx create-react-native-library`.

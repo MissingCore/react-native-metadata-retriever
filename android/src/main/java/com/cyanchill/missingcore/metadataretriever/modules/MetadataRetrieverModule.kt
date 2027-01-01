@@ -120,17 +120,6 @@ class MetadataRetrieverModule(reactContext: ReactApplicationContext) :
           mmrMetadata.extractMetadata(MediaMetadataRetriever.METADATA_KEY_BITRATE)?.toIntOrNull()?.let { metadataMap.putInt("bitrate", it) }
         }
 
-        // Have `albumArtist` fallback to `artist` value if it's not defined, but only when certain
-        // conditions are met (`artist` & `albumTitle` fields are defined).
-        if (metadataMap.hasKey("albumArtist") && metadataMap.isNull("albumArtist")) {
-          if (
-            metadataMap.hasKey("artist") && !metadataMap.isNull("artist") &&
-            metadataMap.hasKey("albumTitle") && !metadataMap.isNull("albumTitle")
-          ) {
-            metadataMap.putString("albumArtist", metadataMap.getString("artist"))
-          }
-        }
-
         successArr.pushMap(ResultObject(uri, metadataMap))
       } catch (e: ExecutionException) {
         val isWantedException =
